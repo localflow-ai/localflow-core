@@ -32,9 +32,9 @@
 
 ## Overview
 
-LocalFlow brings **local-first data analysis to AI**: your data stays on the device, and only metadata about it — column names, statistical samples, document structure — ever reaches the LLM. This is the **metadata-first protocol**: the model acts as a **code generator**, writing analysis code that runs locally, in a sandboxed browser iframe, on your real data. Raw data never crosses the inference boundary, results are deterministic (computed by code, not inferred), and a generated analysis can be saved and re-run on any compatible dataset with no further AI call.
+LocalFlow brings **local-first data analysis to AI**: your data stays on the device, and only metadata about it — column names, statistical samples, document structure — ever reaches the LLM. This is the **metadata-driven protocol** (formerly called *metadata-first*): the model acts as a **code generator**, writing analysis code that runs locally, in a sandboxed browser iframe, on your real data. Raw data never crosses the inference boundary, results are deterministic (computed by code, not inferred), and a generated analysis can be saved and re-run on any compatible dataset with no further AI call.
 
-> 📖 **Full explanation** of the metadata-first protocol — the metadata boundary, two-step execution, key properties, limitations and how it compares to classical cloud and local-model AI — is on the website: **[localflow.fr/metadata-first-ai](https://localflow.fr/metadata-first-ai)**.
+> 📖 **Full explanation** of the metadata-driven protocol — the metadata boundary, two-step execution, key properties, limitations and how it compares to classical cloud and local-model AI — is on the website: **[localflow.fr/metadata-first-ai](https://localflow.fr/metadata-first-ai)**.
 
 ### Architecture overview
 

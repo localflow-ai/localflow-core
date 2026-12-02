@@ -1,6 +1,6 @@
 # localflow-core
 
-The `@localflow/core` library — metadata-first AI framework (`LocalAssistant`, `LocalProxy`, `ProxyClient`). Browser-only at runtime; Node is needed only to build. Published to npm. Part of the multi-repo `localflow/` workspace (sibling repos: proxy, app, console, examples). The public API is documented in `README.md` — keep it current when the API changes.
+The `@localflow/core` library — metadata-driven AI framework (`LocalAssistant`, `LocalProxy`, `ProxyClient`). Browser-only at runtime; Node is needed only to build. Published to npm. Part of the multi-repo `localflow/` workspace (sibling repos: proxy, app, console, examples). The public API is documented in `README.md` — keep it current when the API changes.
 
 ## Build
 - `npm run build` — `tsc` → `dist/` (`.js` + `.d.ts`). `npm run dev` — `tsc --watch`.
